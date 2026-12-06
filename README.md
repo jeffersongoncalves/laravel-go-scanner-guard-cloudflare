@@ -2,6 +2,10 @@
 
 # Laravel Go Scanner Guard Cloudflare
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-cloudflare?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-cloudflare/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-cloudflare/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-cloudflare/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-scanner-guard-cloudflare?style=flat-square)](LICENSE.md)
+
 
 Cloudflare denylist sink for [laravel-go-scanner-guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard). Keeps a Cloudflare **Custom IP List** in sync with your bans and `IPBlocklist`, so a WAF custom rule blocks them at the edge: banned scanners never reach your server, and one list covers every zone in the account.
 
